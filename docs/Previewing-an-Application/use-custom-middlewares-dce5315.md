@@ -22,7 +22,7 @@ With the application reload middleware, developers can preview SAP Fiori element
 
 ### Example Configuration
 
-To start the application reload middleware with its default settings, execute `npx fiori run` in your project with the configuration below in the `ui5.yaml` file.
+To start the application reload middleware with its default settings, run `npx fiori run` in your project with the configuration below in the `ui5.yaml` file.
 
 ```
 server:
@@ -167,7 +167,7 @@ The proxy middleware provides you with the capabilities to connect to different 
 
 -   **Connect to a back-end system**
 
-    To forward any request starting with the `path` parameter to the provided back end `url`, execute `npx fiori run` in your project with the configuration below in the `ui5.yaml` file.
+    To forward any request starting with the `path` parameter to the provided back end `url`, run `npx fiori run` in your project with the configuration below in the `ui5.yaml` file.
 
     ```
     - name: fiori-tools-proxy
@@ -299,7 +299,7 @@ The serve static middleware provides the capability to serve any static resource
 
 SAPUI5 SDK version is downloaded and extracted locally on your computer. You can download the SAPUI5 sources from the [SAP Development Tools](https://tools.hana.ondemand.com/#sapui5) page.
 
-If you want to serve the SAPUI5 resources from your computer, execute `npx fiori run` in your project with the configuration below in the `ui5.yaml` file. Any request starting with the `path` parameter is forwarded to the local path provided in the `src` parameter.
+If you want to serve the SAPUI5 resources from your computer, run `npx fiori run` in your project with the configuration below in the `ui5.yaml` file. Any request starting with the `path` parameter is forwarded to the local path provided in the `src` parameter.
 
 ```
 server:
@@ -318,7 +318,7 @@ server:
 
 ### Example Configuration for serving any resources locally
 
-If you want to serve any resources from your computer, execute `npx fiori run` in your project with the configuration below in the `ui5.yaml` file. Any request starting with the `path` parameter is forwarded to the local path provided in the `src` parameter.
+If you want to serve any resources from your computer, run `npx fiori run` in your project with the configuration below in the `ui5.yaml` file. Any request starting with the `path` parameter is forwarded to the local path provided in the `src` parameter.
 
 ```
 server:

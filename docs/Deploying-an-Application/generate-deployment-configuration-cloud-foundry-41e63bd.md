@@ -49,7 +49,7 @@
 
 -   **MultiApps Cloud Foundry plugin**.
 
-    MultiApps Cloud Foundry plugin performs multitarget application \(MTA\) operations in Cloud Foundry, such as deploying, removing, viewing, and more. To install the Multi-Apps Cloud Foundry CLI plugin, execute the following command:
+    MultiApps Cloud Foundry plugin performs multitarget application \(MTA\) operations in Cloud Foundry, such as deploying, removing, viewing, and more. To install the Multi-Apps Cloud Foundry CLI plugin, run the following command:
 
     ```
     cf install-plugin -r CF-Community "multiapps"
@@ -62,7 +62,7 @@
 -   A correctly configured destination to the back-end system.
 -   User authorization on Cloud Foundry to deploy.
 
-    To connect to Cloud Foundry, execute
+    To connect to Cloud Foundry, run
 
     > ### Code Syntax:  
     > ```

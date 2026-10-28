@@ -58,7 +58,7 @@ To access Cloud Foundry services from SAP Business Technology Platform, download
 
 ## Prerequisites
 
-Ensure that you have the following scope set in your `npm` configuration. Execute the following command:
+Ensure that you have the following scope set in your `npm` configuration. Run the following command:
 
 ```
 npm config get @sap:registry

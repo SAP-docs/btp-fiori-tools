@@ -4,7 +4,7 @@
 
 Exposing an application to the central application router supposes the creation of subaccount level destinations requiring the organization manager authorizations.
 
-Open the [SAP Business Technology Platform Cockpit](https://account.int.sap.eu2.hana.ondemand.com/cockpit#/globalaccount/2fcd6ac6-b8e0-40e8-aa71-a357aa99585e/subaccount/f57f211e-2733-4cc6-b645-74f02d034a58)
+Open the [SAP Business Technology PlatformCockpit](https://account.int.sap.eu2.hana.ondemand.com/cockpit#/globalaccount/2fcd6ac6-b8e0-40e8-aa71-a357aa99585e/subaccount/f57f211e-2733-4cc6-b645-74f02d034a58)
 
 
 
@@ -107,5 +107,5 @@ Open the *manifest.json* file of your application and add the parameter below to
 Rebuild and deploy your mta project.
 
 > ### Note:  
-> If you do not execute the steps above, then you will be able to configure the application to work in cFLP but it will fail with an error when it is loaded.
+> If you do not run the steps above, then you will be able to configure the application to work in cFLP but it will fail with an error when it is loaded.
 

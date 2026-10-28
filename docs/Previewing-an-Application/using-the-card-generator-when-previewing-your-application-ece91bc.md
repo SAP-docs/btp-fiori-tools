@@ -2,9 +2,9 @@
 
 <link rel="stylesheet" type="text/css" href="../css/sap-icons.css"/>
 
-# Using the Card Editor When Previewing Your Application
+# Using the Card Generator When Previewing Your Application
 
-You can use the Card Editor to create cards when previewing a CAP Node.js project or an ABAP-based application.
+You can use the Card Generator to create cards when previewing a CAP Node.js project or an ABAP-based application.
 
 
 
@@ -36,12 +36,12 @@ You can use the Card Editor to create cards when previewing a CAP Node.js projec
 
 
 
-## Adding the Card Editor Configuration
+## Adding the Card Generator Configuration
 
-To add the configuration for the Card Editor to your project, proceed as follows:
+To add the configuration for the Card Generator to your project, proceed as follows:
 
 1.  Open the *Application Info* page.
-2.  Under *Configuration*, click *Add for Card Editor*.
+2.  Under *Configuration*, click *Add for Card Generator*.
 
 The `npx --yes @sap-ux/create@latest add cards-editor` command runs and performs the following changes:
 
@@ -50,11 +50,11 @@ The `npx --yes @sap-ux/create@latest add cards-editor` command runs and performs
 
 
 
-## Using the Card Editor
+## Using the Card Generator
 
-To use the Card Editor, click <span class="SAP-icons-V5"></span> \(*Refresh*\) next to *Application Info* and then perform the following:
+To use the Card Generator, click <span class="SAP-icons-V5"></span> \(*Refresh*\) next to *Application Info* and then perform the following:
 
-1.  Under *Manage*, click *Open Card Editor*.
+1.  Under *Manage*, click *Open Card Generator*.
 
     The npm script to start the Card Generator runs and the application preview opens in a new tab in your browser.
 
@@ -62,7 +62,7 @@ To use the Card Editor, click <span class="SAP-icons-V5"></span> \(*Refresh*\
 
     The *Select: Service Details* dialog opens.
 
-3.  **\(Optional\)**: You can select a different *Service* from the one that is pre-selected.
+3.  **\(Optional\)**: You can select a different *Service* than the preselected one.
 4.  Select an *Entity Set Path*.
 5.  Select a *Context Path*.
 6.  Click *Apply*.

@@ -196,7 +196,7 @@ For more information about CAP services, see: [https://cap.cloud.sap/docs/about/
     -   [Cloud CAP Samples](https://github.com/SAP-samples/cloud-cap-samples)
 
         > ### Note:  
-        > If you use one of the sample projects, ensure the workspace root is set to the cloned repository and execute `npm install`.
+        > If you use one of the sample projects, ensure the workspace root is set to the cloned repository and run `npm install`.
 
 
 
@@ -234,7 +234,7 @@ For more information about CAP services, see: [https://cap.cloud.sap/docs/about/
 
 **Project Prerequisites**
 
--   Ensure `cds`, `java`, and `mvn` are installed on your computer to be able to execute these commands in the terminal and identify their version numbers:
+-   Ensure `cds`, `java`, and `mvn` are installed on your computer to be able to run these commands in the terminal and identify their version numbers:
 
     ```
      cds --version
@@ -249,7 +249,7 @@ For more information about CAP services, see: [https://cap.cloud.sap/docs/about/
     -   [CAP Samples for Java](https://github.com/SAP-samples/cloud-cap-samples-java/)
 
         > ### Note:  
-        > If you use one of the sample projects, confirm that all system requirements are met. Execute the `mvn` command:
+        > If you use one of the sample projects, confirm that all system requirements are met. Run the `mvn` command:
         > 
         > ```
         > cd cloud-cap-samples-java
@@ -282,7 +282,7 @@ For more information about CAP services, see: [https://cap.cloud.sap/docs/about/
     For more information on the *Project Attributes* wizard page, see [SAP Fiori Elements Application](sap-fiori-elements-1488469.md#loio1488469a315c442fa116ab4449d4ad27__project_attributes).
 
 8.  Click *Finish*.
-9.  In the terminal, execute the command `mvn spring-boot:run`.
+9.  In the terminal, run the command `mvn spring-boot:run`.
 10. Open the file `app/books/README.md` and find the link leading to the application, such as `http://localhost:8080/books/webapp/index.html`.
 11. Click the link to the application.
 12. When prompted, enter the username and password. For example, `user/user` or `admin/admin`.

@@ -12,7 +12,7 @@ SAP Fiori tools support undeployment from ABAP systems as well as undeployment f
 
 To undeploy an application that is deployed to an ABAP system, perform the following steps:
 
-1.  In the terminal, within your project, execute the following command:
+1.  In the terminal, within your project, run the following command:
 
     ```
     npm run undeploy
@@ -34,13 +34,13 @@ To undeploy an application that is deployed to an ABAP system, perform the follo
 
 To undeploy an application from outside a specific project, replace a placeholder and enter the command depending on the environment you work in.
 
--   In VS Code, execute the following command:
+-   In VS Code, run the following command:
 
     ```
     npx @sap/ux-ui5-tooling fiori undeploy --url <Target_ABAP_system_url> --name <Application_name> --transport <Transport_request> --client <Client_number> --noConfig
     ```
 
--   In SAP Business Application Studio, execute the following command:
+-   In SAP Business Application Studio, run the following command:
 
     ```
     npx @sap/ux-ui5-tooling fiori undeploy --destination <Destination_name> --name <Application_name> --transport <Transport_request> --client <Client_number> --noConfig
@@ -65,7 +65,7 @@ To undeploy an application from Cloud Foundry, perform the following steps:
 
     For more information, see [https://api.cf.sap.hana.ondemand.com/](https://api.cf.sap.hana.ondemand.com/).
 
-2.  In the terminal, execute the following command:
+2.  In the terminal, run the following command:
 
     ```
     cf undeploy <mta-id> --delete-services --delete-service-keys

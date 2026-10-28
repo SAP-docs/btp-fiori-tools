@@ -6,7 +6,7 @@ Create an adaptation project from existing OData v2/v4 SAP Fiori elements-based 
 
 1.  If you aren't already logged in to your Cloud Foundry account:
     1.  Open console in Visual Studio Code \(VS Code\).
-    2.  Type `cf login` and execute the command.
+    2.  Type `cf login` and run the command.
     3.  Follow the onscreen instructions until you are successfully logged in.
     4.  Close the console and continue with the procedure.
 

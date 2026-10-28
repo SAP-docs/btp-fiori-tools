@@ -83,6 +83,6 @@ The SAPUI5 repository service is active and reachable but whenever I deploy an a
 
 SAP Fiori tools CLI offers additional help options to find more information about the various commands and their options for deployment plus other commands.
 
--   Execute the following command to list all the available commands: `npx fiori help`.
--   Execute the following command to get the details about a specific command. For example: `npx fiori deploy help`.
+-   Run the following command to list all the available commands: `npx fiori help`.
+-   Run the following command to get the details about a specific command. For example: `npx fiori deploy help`.
 

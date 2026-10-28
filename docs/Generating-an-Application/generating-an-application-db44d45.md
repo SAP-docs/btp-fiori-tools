@@ -6,7 +6,7 @@
 
 To create an application in Visual Studio Code \(VS Code\) or SAP Business Application Studio, perform the following steps:
 
-1.  Open the Command Palette in Visual Studio Code \([CMD\]/[CTRL\] + [Shift\] + [P\]\) and execute the `Fiori: Open Application Generator`command or *Start from template* in SAP Business Application Studio.
+1.  Open the Command Palette in Visual Studio Code \([CMD\]/[CTRL\] + [Shift\] + [P\]\) and run the `Fiori: Open Application Generator`command or *Start from template* in SAP Business Application Studio.
 
     > ### Note:  
     > In SAP Business Application Studio, use one of the following dev spaces, depending on your development needs:

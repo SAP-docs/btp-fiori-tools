@@ -8,7 +8,7 @@ You can enable *Peek Definition* and *Go to Definition* to navigate and preview 
 
 ## Prerequisites
 
-You must enable the `cds.contributions.features.index` setting in your user or workspace settings to enable these features in CAP projects.
+You must enable the `"cds.contributions.features.index"` setting in your user or workspace settings to enable these features for CAP CDS annotations in CAP projects.
 
 
 

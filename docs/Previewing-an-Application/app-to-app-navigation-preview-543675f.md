@@ -8,7 +8,7 @@ With the `Fiori: Enable App-to-App Navigation Preview` command, you can enable t
 
 For more information on configuring external navigation with SAP Fiori elements, see [Configuring External Navigation](https://ui5.sap.com/sdk/#/topic/1d4a0f94bfee48d1b50ca8084a76beec).
 
-1.  Open the *Command Palette* \([CMD/CTRL\] + [Shift\] + [P\] \) and execute the `Fiori: Enable App-to-App Navigation Preview` command.
+1.  Open the *Command Palette* \([CMD/CTRL\] + [Shift\] + [P\] \) and run the `Fiori: Enable App-to-App Navigation Preview` command.
 2.  Select the source application from where the navigation shall originate.
 3.  Select the target application to which the navigation shall lead.
 

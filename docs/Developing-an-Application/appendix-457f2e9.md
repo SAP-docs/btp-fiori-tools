@@ -195,9 +195,6 @@ Define how the field is represented in create or edit mode. Available options de
 
 The *External ID* property is mainly used for the entity type properties of the `Edm.Guid` type to display a human-readable identifier on the UI instead of the`Edm.Guid` value.
 
-> ### Tip:  
-> If a value help is defined, the *External ID* value must be a direct property of the entity used as the *Value Source Entity* in the value help.
-
 <a name="loio0cb6999ed1004cccbeb06fee763eb8bb"/>
 
 <!-- loio0cb6999ed1004cccbeb06fee763eb8bb -->
@@ -214,7 +211,7 @@ You can also display an additional value to indicate a forecast. You can choose 
 
 ## Hidden
 
-The *Hidden* property defines if a feature should be hidden in the application UI. Once you have activated the *Hidden* feature with the toggle button, you can choose the boolean property as a hiding condition in the *Hide by Property* field.
+The *Hidden* property defines if a UI feature, such as a table column or section on an object page, should be hidden in the application UI. Once you have activated the *Hidden* property with the toggle button, you can choose the Boolean property as a hiding condition in the *Hide by Property* field.
 
 <a name="loio4e8bb3df433546f8a80f16e53b29e4c1"/>
 
@@ -633,7 +630,7 @@ When the *Value Help* option is selected, the *Define Value Help Properties* dia
 
     If you work in the CAP project and the field value is defined as an association, the first key property of the associated entity is automatically suggested.
 
--   **External ID**: Property representing a human-readable identifier to be displayed on the UI instead of the *Value Source Property* value. *External ID* is not displayed in the dialog if value help is defined in the service metadata of the value list, because the annotation is not supported in ABAP back ends.
+-   **External ID**: Property representing a human-readable identifier to be displayed on the UI instead of the *Value Source Property* value.
 -   **Value Description Property**: Property to be used for displaying the additional text along with or instead of the input value.
 
     This property is usually defined if the *Value Source Property* represents a code or ID. For example, if the *Value Source Property* is set to the `Type` field representing `CapexType` code, we recommend that the *Value Description Property* represents the human-readable description of the `CapexType`.

@@ -9,7 +9,7 @@
 
 In Visual Studio Code, you can create additional run configurations that define how your project is executed. To do so, perform the following steps:
 
-1.  From the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \), execute the`Fiori: Open Run Configurations` command.
+1.  From the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \), run the`Fiori: Open Run Configurations` command.
 2.  Select the project to which you want to add a new configuration and press [Enter\] to confirm.
 3.  The existing run configurations for the selected project are displayed. Click *Create*.
 4.  Provide the following information:

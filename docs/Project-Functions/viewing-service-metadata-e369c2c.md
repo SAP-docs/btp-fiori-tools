@@ -23,7 +23,7 @@ You can launch the Service Modeler in several ways:
 
 -   **Use the Command Palette**
 
-    -   Open the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \) and execute the `SAP Fiori tools: Service Modeler: Open Service Modeler command`.
+    -   Open the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \) and run the `SAP Fiori tools: Service Modeler: Open Service Modeler command`.
     -   Select the SAP Fiori elements project from your workspace.
 
         > ### Note:  

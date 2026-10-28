@@ -17,7 +17,7 @@ Start the application using the `npm run start-local` command. Then, the applica
     > 
     > -   Use the [CTRL\] + [\`\]  keyboard shortcut with the backtick character.
     > -   Use the *View* \> *Terminal* menu command.
-    > -   From the *Command Palette* \([CMD/CTRL\] + [Shift\] + [P\] \), execute the `View: Toggle Integrate Terminal` command.
+    > -   From the *Command Palette* \([CMD/CTRL\] + [Shift\] + [P\] \), run the `View: Toggle Integrate Terminal` command.
 
 2.  Ensure you are in the root directory of your project.
 3.  In the terminal pane, type `npm run start-local` and press *Enter*.

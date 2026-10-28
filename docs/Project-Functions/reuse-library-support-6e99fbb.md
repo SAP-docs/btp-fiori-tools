@@ -12,7 +12,7 @@ A library to be used in your project has to reside in your workspace, in either 
 
 To create a new reusable library that can be referenced in your SAP Fiori application, do the following steps:
 
-1.  Open the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \) and execute the `Fiori: Open Reusable Library Generator` command.
+1.  Open the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \) and run the `Fiori: Open Reusable Library Generator` command.
 2.  Provide your library module name and namespace, and choose a minimum version of SAPUI5.
 3.  From the *Library Folder Path* drop-down list, choose the directory for the new reusable library. The library folder generated consists of the namespace and module name.
 4.  You can optionally choose to generate your library with OData service.
@@ -36,7 +36,7 @@ To create a new reusable library that can be referenced in your SAP Fiori applic
 
 To add a reference for reusing an SAP Fiori library, perform the following steps:
 
-1.  Open the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \) and execute the `Fiori: Add Reference to SAP Fiori Reusable Libraries` command.
+1.  Open the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \) and run the `Fiori: Add Reference to SAP Fiori Reusable Libraries` command.
 2.  From the *Project Folder Path* drop-down list, select the SAP Fiori project that exists in your current workspace.
 3.  Select *Reusable Library Source* as a workspace.
 4.  Select reusable libraries or components from the list.

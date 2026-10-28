@@ -3,7 +3,7 @@
 # Capabilities Overview
 
 > ### Note:  
-> To view information on the features available in your application, open the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \) and execute the *Fiori: Open Application Info* command. For more information, see [Application Information](../Project-Functions/application-information-c3e0989.md).
+> To view information on the features available in your application, open the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \) and run the *Fiori: Open Application Info* command. For more information, see [Application Information](../Project-Functions/application-information-c3e0989.md).
 
 The following table lists the SAP Fiori tools features provided in each template and data source.
 
@@ -234,7 +234,7 @@ Add the SAP Fiori launchpad configuration to the application.
 <tr>
 <td valign="top">
 
-Add Card Editor Configuration
+Add Card Generator Configuration
 
 </td>
 <td valign="top">
@@ -244,7 +244,7 @@ Add Card Editor Configuration
 </td>
 <td valign="top">
 
-Add the Card Editor configuration to the project.
+Add the Card Generator configuration to the project.
 
 </td>
 <td valign="top">
@@ -820,7 +820,7 @@ Check Node Modules
 </td>
 <td valign="top">
 
-Execute command that checks all node module dependencies for newer versions.
+Run command that checks all node module dependencies for newer versions.
 
 </td>
 <td valign="top">

@@ -77,7 +77,7 @@ Last Updated: May 2023
         -   [Create a New Run Configuration in SAP Business Application Studio](Previewing-an-Application/create-a-new-run-configuration-in-sap-business-application-studio-05f2a9e.md)
     -   [App-to-App Navigation Preview](Previewing-an-Application/app-to-app-navigation-preview-543675f.md)
     -   [Preview an Application on External SAP Fiori Launchpad](Previewing-an-Application/preview-an-application-on-external-sap-fiori-launchpad-c789692.md)
-    -   [Using the Card Editor When Previewing Your Application](Previewing-an-Application/using-the-card-editor-when-previewing-your-application-ece91bc.md)
+    -   [Using the Card Generator When Previewing Your Application](Previewing-an-Application/using-the-card-generator-when-previewing-your-application-ece91bc.md)
     -   [Developer Variant Creation](Previewing-an-Application/developer-variant-creation-ceb845a.md)
     -   [Preview an Application with the SAP Horizon Theme](Previewing-an-Application/preview-an-application-with-the-sap-horizon-theme-2a42256.md)
 -   [Developing an Application](Developing-an-Application/developing-an-application-a9c0043.md)

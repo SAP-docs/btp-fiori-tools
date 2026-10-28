@@ -28,13 +28,15 @@ To use the MCP Server for SAP Fiori in SAP Business Application Studio, open the
 
 For more information about how to use this MCP server outside of these IDEs or with other AI coding assistants, see [@sap-ux/fiori-mcp-server - Setup](https://www.npmjs.com/package/@sap-ux/fiori-mcp-server#setup).
 
+For more information about how to use this MCP server to develop a full-stack SAP Fiori elements app with an ABAP service, see the [Build a Full-Stack SAP Fiori Elements App on an ABAP Service with AI](https://github.com/SAP-samples/fiori-abap-fullstack-ai-tutorial) tutorial.
+
 
 
 ## Setting a Specific Version and Disabling the MCP Server for SAP Fiori
 
 You can set a specific version ahead of the automatic update and disable the MCP server in the settings of your IDE. To do so, proceed as follows:
 
--   Open the Command Palette using [CTRL\]/[CMD\][Shift\] + [P\]  and execute *Preferences: Open User Settings*.
+-   Open the Command Palette using [CTRL\]/[CMD\][Shift\] + [P\]  and run *Preferences: Open User Settings*.
 -   Search for `MCP for SAP`.
 -   Set a specific version number in *Sap* \> *Ux* \> *Fiori Tools* \> *Mcp Server: Version*.
 -   Disable the *Sap* \> *Ux* \> *Fiori Tools* \> *Mcp Server: Enable*.

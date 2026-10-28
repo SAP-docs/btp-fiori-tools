@@ -68,15 +68,15 @@ You have deployed an app variant, which you created using an adaptation project,
 
 1.  In your project folder, open the `manifest.appdescr_variant` file in your adaptation project and copy the value of the `id` element.
 
-2.  In the back-end system, start transaction `SE38` and execute report `/UI5/DEL_ADAPTATION_PROJECT`.
+2.  In the back-end system, start transaction `SE38` and run report `/UI5/DEL_ADAPTATION_PROJECT`.
 
 3.  Paste the copied `ID` of the app variant that you want to delete or use the [F4\] help to find it.
 
-4.  Click *Execute* \([F8\]\).
+4.  Click *Run* \([F8\]\).
 
 5.  If prompted, select or create a transport request.
 
-6.  In the overview of the files that will be deleted, click *Execute* \([Shift\] + [F1\]  \) again.
+6.  In the overview of the files that will be deleted, click *Run* \([Shift\] + [F1\]  \) again.
 
 
 

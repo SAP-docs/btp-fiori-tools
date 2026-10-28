@@ -55,7 +55,7 @@ Controller extensions let the developer to add new methods and override methods.
     Example:
 
     ```
-    <Button press=".extension.my.sample.ControllerExtension.publicMethod" text="Execute"></Button>
+    <Button press=".extension.my.sample.ControllerExtension.publicMethod" text="Run"></Button>
     
     ```
 

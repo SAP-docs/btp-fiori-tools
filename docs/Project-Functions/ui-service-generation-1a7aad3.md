@@ -8,7 +8,7 @@ Use the UI Service Generator to create a UI service for your SAP Fiori project.
 
 ## Procedure
 
-1.  Open the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \) and execute the `Fiori: Generate UI Service command`.
+1.  Open the Command Palette \([CMD/CTRL\] + [Shift\] + [P\] \) and run the `Fiori: Generate UI Service command`.
 
 2.  Select the following depending on your integrated development environment \(IDE\):
 

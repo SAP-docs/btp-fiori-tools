@@ -25,7 +25,7 @@ The following prerequisites are required in the root `package.json` file:
 -   <code><code>cds-plugin-ui5</code></code> with a version equal to or greater than 0.17.9 under `devDependencies`.
 -   <code><code>workspaces: ["app/*"]</code></code>
 
-These are automatically added when you generate a CAP application with SAP Fiori tools. If they are missing, execute the following command: `npx --yes @sap-ux/create@latest add cds-plugin-ui5`.
+These are automatically added when you generate a CAP application with SAP Fiori tools. If they are missing, run the following command: `npx --yes @sap-ux/create@latest add cds-plugin-ui5`.
 
 
 
@@ -33,11 +33,11 @@ These are automatically added when you generate a CAP application with SAP Fiori
 
 To preview a CAP Node.js project using the terminal, proceed as follows:
 
-1.  Open a terminal in the root directory of your CAP project and execute `cds watch`.
+1.  Open a terminal in the root directory of your CAP project and run `cds watch`.
 
     The CDS server on `http://localhost:4004` is started and serves all UI5 apps registered in the workspace.
 
-2.  Execute `npm run watch-<appName>` in the terminal to open a specific application directly.
+2.  Run `npm run watch-<appName>` in the terminal to open a specific application directly.
 
 
 
@@ -49,7 +49,7 @@ To preview a CAP Node.js application using the context menu, right-click the app
 
 -   *start*: `cds serve` - Starts the preview for the project.
 -   *<Application Name\>*: `cds watch --open <Application Folder>/<index.html>?sap-ui-xx-viewCache=false` - Starts the preview for a specific application.
--   *start-card-generator-<Application Name\>*: `cds watch --open <Application Folder>/test/flpCardGenerator`: Starts the card generator for a specific application. For more information, see [Using the Card Editor When Previewing Your Application](using-the-card-editor-when-previewing-your-application-ece91bc.md).
+-   *start-card-generator-<Application Name\>*: `cds watch --open <Application Folder>/test/flpCardGenerator`: Starts the card generator for a specific application. For more information, see [Using the Card Generator When Previewing Your Application](using-the-card-generator-when-previewing-your-application-ece91bc.md).
 
 
 
@@ -60,7 +60,7 @@ The `cds-plugin-ui5` node module and `fiori-tools-preview` middleware provide th
 -   A local sandbox for SAP Fiori launchpad at `/test/flp.html`. Custom paths are also supported.
 -   Flex support using `WorkspaceConnector` and `LocalStorageConnector`.
 -   Integration with the Page Map and Guided Development. For more information, see [Define Application Structure](../Developing-an-Application/define-application-structure-bae38e6.md) and [Use Feature Guides](../Developing-an-Application/use-feature-guides-0c9e518.md).
--   Card Generator support to create cards. For more information, see [Using the Card Editor When Previewing Your Application](using-the-card-editor-when-previewing-your-application-ece91bc.md).
+-   Card Generator support to create cards. For more information, see [Using the Card Generator When Previewing Your Application](using-the-card-generator-when-previewing-your-application-ece91bc.md).
 
 Without the `cds-plugin-ui5` node module, you can still navigate directly to the application, for example, `http://localhost:4004/<appId>/webapp/index.html`.
 
@@ -72,11 +72,11 @@ CAP Java does not support UI5 server middleware so only previewing a specific ap
 
 To preview a CAP Java application, proceed as follows:
 
-1.  Open a terminal in the root directory of your Java project and execute `mvn spring-boot:run`.
+1.  Open a terminal in the root directory of your Java project and run `mvn spring-boot:run`.
 
     The preview server is started at `http://localhost:8080`.
 
-2.  Open a second terminal in the application folder and execute `ui5 serve`.
+2.  Open a second terminal in the application folder and run `ui5 serve`.
 
     You can also use the context menu to preview an application. For more information, see [Previewing an Application](previewing-an-application-b962685.md).
 

@@ -12,8 +12,8 @@ Annotation LSP provides error, warning, and info messages, as well as actions to
 
 ## Prerequisites
 
--   You must enable the `"cds.contributions.features.diagnostics"` setting in your user or workspace settings.
--   You must enable the `cds.contributions.features.quickFixes"` setting in your user or workspace settings.
+-   You must enable the `"cds.contributions.features.diagnostics"` setting in your user or workspace settings to use diagnostics for CAP CDS annotations.
+-   You must enable the `"cds.contributions.features.quickFixes"` setting in your user or workspace settings to use diagnostics for CAP CDS annotations.
 
 
 

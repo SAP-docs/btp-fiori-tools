@@ -24,7 +24,7 @@ To add JavaScript code assist libraries to the already generated application wit
     { "plugins": ["@sap/ui5-jsdocs"], "extends": ["plugin:@sap/ui5-jsdocs/recommended", "eslint:recommended"] }
     ```
 
-4.  Delete the `node_modules` folder and execute `npm install`.
+4.  Delete the `node_modules` folder and run `npm install`.
 
 Open a `.js` file to see the code completion for SAPUI5:
 

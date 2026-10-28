@@ -54,7 +54,7 @@ We recommend that you fix this error by installing the required certificates usi
 
         macOS
 
-        -   In the command-line terminal, before executing the Yeoman command to run the generators, execute the following command:
+        -   In the command-line terminal, before executing the Yeoman command to run the generators, run the following command:
 
             `export NODE_EXTRA_CA_CERTS=path/to/certificate/file`
 
