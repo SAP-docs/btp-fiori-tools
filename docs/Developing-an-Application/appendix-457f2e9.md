@@ -193,7 +193,7 @@ Define how the field is represented in create or edit mode. Available options de
 
 *External ID* is a property for fields, filter fields, columns, and value help.
 
-The *External ID* property is mainly used for the entity type properties of the `Edm.Guid` type to display a human-readable identifier on the UI instead of the`Edm.Guid` value.
+The *External ID* property is mainly used for the entity type properties of the `Edm.Guid` type to display a human-readable identifier on the UI instead of the `Edm.Guid` value.
 
 <a name="loio0cb6999ed1004cccbeb06fee763eb8bb"/>
 

@@ -3,7 +3,7 @@
 # Generating an Application with the Project Accelerator Using SAP Fiori Tools AI
 
 > ### Note:  
-> The Project Accelerator is planned to be deprecated at the end of 2026. A more powerful solution is already available using MCP servers and skills. For more information, see [Developing an App with the MCP Server for SAP Fiori Using AI](Developing-an-Application/developing-an-app-with-the-mcp-server-for-sap-fiori-using-ai-ee7c92b.md).
+> The Project Accelerator is planned to be deprecated at the end of 2026. A more powerful solution is already available using MCP servers and skills. For more information, see [Developing an App with the MCP Server for SAP Fiori and Skills Using AI](Developing-an-Application/developing-an-app-with-the-mcp-server-for-sap-fiori-and-skills-using-ai-ee7c92b.md).
 
 You can use the Project Accelerator to generate projects that include SAP Fiori elements applications based on the following programming models:
 

@@ -5,7 +5,7 @@
 Learn how to develop an application in a CAP project generated with the Project Accelerator using advanced features of application modeler.
 
 > ### Note:  
-> Advanced experimental features is planned to be deprecated at the end of 2026. A more powerful solution is already available using MCP servers and skills. For more information, see [Developing an App with the MCP Server for SAP Fiori Using AI](Developing-an-Application/developing-an-app-with-the-mcp-server-for-sap-fiori-using-ai-ee7c92b.md).
+> Advanced experimental features is planned to be deprecated at the end of 2026. A more powerful solution is already available using MCP servers and skills. For more information, see [Developing an App with the MCP Server for SAP Fiori and Skills Using AI](Developing-an-Application/developing-an-app-with-the-mcp-server-for-sap-fiori-and-skills-using-ai-ee7c92b.md).
 
 Application modeler offers advanced features you can use to develop applications generated with the Project Accelerator.
 
